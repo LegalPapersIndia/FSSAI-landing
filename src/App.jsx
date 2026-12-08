@@ -30,12 +30,12 @@ export default function App() {
       <TrustStrip />
       <WhoNeedsFssai />
       <LicenseTypes />
-      <Services />
+       <InTheNews />
       <Pricing />
       <ProcessSteps />
       {/* <WhyUs /> */}
       <DocumentsRequired />
-      <InTheNews />
+      <Services />
       <Gallery />
       <FAQ />
       <AppPromo />
